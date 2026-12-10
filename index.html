@@ -16,6 +16,10 @@
  header { background: var(--navy); color: #fff; padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
  header h1 { font-size: 1.05rem; margin: 0; flex: 1; }
  header a { color: #cfe0f5; font-size: .85rem; }
+ #tabs { display: flex; gap: 6px; padding: 6px 10px; background: #e8edf3; overflow-x: auto; }
+ #tabs[hidden] { display: none; }
+ #tabs a { padding: 5px 10px; border-radius: 6px; text-decoration: none; color: var(--navy); background: #fff; white-space: nowrap; font-size: .9rem; }
+ #tabs a.on { background: var(--navy); color: #fff; }
  #c { flex: 1; width: 100%; min-height: 0; display: block; touch-action: none; }
  #pick { text-align: center; font-size: .9rem; padding: 4px; color: #444; min-height: 1.6em; }
  .bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 10px; background: #fff; border-top: 1px solid #dde1e6; align-items: center; }
@@ -38,6 +42,7 @@
 </div>
 <div id="app" hidden>
  <header><h1 id="title"></h1><a href="./#" onclick="location.hash='';location.search='';return false">όλα τα μοντέλα</a></header>
+ <nav id="tabs" hidden></nav>
  <canvas id="c"></canvas>
  <div id="pick">Πατήστε ένα εξάρτημα για το όνομά του</div>
  <div class="bar">

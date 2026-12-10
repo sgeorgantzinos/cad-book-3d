@@ -1,7 +1,72 @@
 {
+ "phi01": {
+  "title": "Πλάκα Φ-01",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-01",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi02": {
+  "title": "Κλιμακωτό μπλοκ Φ-02",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-02",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi03": {
+  "title": "Γωνιακό στήριγμα Φ-03",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-03",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi04": {
+  "title": "Μπλοκ V Φ-04",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-04",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi05": {
+  "title": "Οδηγός Φ-05",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-05",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi06": {
+  "title": "Μοχλός Φ-06",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-06",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
  "phi07": {
   "title": "Φλάντζα Φ-07",
-  "ref": "Σχήμα 4.x (Άσκηση φλάντζας)",
   "parts": [
    {
     "node": "p00",
@@ -11,9 +76,30 @@
   ],
   "explode": false
  },
+ "phi08": {
+  "title": "Κάλυμμα Φ-08",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-08",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi09": {
+  "title": "Παραμετρική πλάκα Φ-09",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-09",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
  "phi10": {
   "title": "Τροχαλία Φ-10",
-  "ref": "Τροχαλία Φ-10",
   "parts": [
    {
     "node": "p00",
@@ -25,7 +111,6 @@
  },
  "phi11": {
   "title": "Βραχίονας Φ-11",
-  "ref": "Βραχίονας Φ-11",
   "parts": [
    {
     "node": "p00",
@@ -35,9 +120,195 @@
   ],
   "explode": false
  },
+ "phi12": {
+  "title": "Δείκτης λαδιού Φ-12",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-12",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi13": {
+  "title": "Πιόνι Φ-13",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-13",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi14": {
+  "title": "Γάντζος Φ-14",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-14",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi15": {
+  "title": "Πάτος κουτιού Φ-15",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-15",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi16": {
+  "title": "Καπάκι κουτιού Φ-16",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-16",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi17": {
+  "title": "Κλιμακωτός άξονας Φ-17",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-17",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi18": {
+  "title": "Χιτώνιο Φ-18",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-18",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi19": {
+  "title": "Βάση μέγγενης Φ-19",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-19",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi22": {
+  "title": "Ταυ σωλήνα Φ-22",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-22",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi23": {
+  "title": "Χοάνη Φ-23",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-23",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi24": {
+  "title": "Γωνία ελάσματος Φ-24",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-24",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi25": {
+  "title": "Συγκολλητή βάση Φ-25",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-25",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi26": {
+  "title": "Πινιόν Φ-26",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-26",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi27": {
+  "title": "Ελατήριο Φ-27",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-27",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi28": {
+  "title": "Εργονομική λαβή Φ-28",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-28",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi29": {
+  "title": "Πώμα Φ-29",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-29",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
+ "phi30": {
+  "title": "Πάνελ CubeSat Φ-30",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-30",
+    "ex": null
+   }
+  ],
+  "explode": false
+ },
  "sigma1": {
   "title": "Τροχαλία ανάρτησης Σ-1",
-  "ref": "Συναρμολόγηση Σ-1",
   "parts": [
    {
     "node": "p00",
@@ -132,9 +403,140 @@
   ],
   "explode": true
  },
+ "sigma2": {
+  "title": "Κουτί με γάντζο Σ-2",
+  "parts": [
+   {
+    "node": "p00",
+    "name": "Φ-15",
+    "ex": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "node": "p01",
+    "name": "Φ-16",
+    "ex": [
+     0,
+     0,
+     75
+    ]
+   },
+   {
+    "node": "p02",
+    "name": "Φ-14",
+    "ex": [
+     0,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "node": "p03",
+    "name": "Ροδέλα M12",
+    "ex": [
+     0,
+     0,
+     17.5
+    ]
+   },
+   {
+    "node": "p04",
+    "name": "Περικόχλιο M12",
+    "ex": [
+     0,
+     0,
+     37.5
+    ]
+   },
+   {
+    "node": "p05",
+    "name": "Κρίκος M12",
+    "ex": [
+     0,
+     0,
+     110.00000000000001
+    ]
+   },
+   {
+    "node": "p06",
+    "name": "Ακέφαλος M6",
+    "ex": [
+     0,
+     0,
+     40.0
+    ]
+   },
+   {
+    "node": "p07",
+    "name": "Πεταλούδα M6",
+    "ex": [
+     0,
+     0,
+     100.0
+    ]
+   },
+   {
+    "node": "p08",
+    "name": "Ακέφαλος M6",
+    "ex": [
+     0,
+     0,
+     40.0
+    ]
+   },
+   {
+    "node": "p09",
+    "name": "Πεταλούδα M6",
+    "ex": [
+     0,
+     0,
+     100.0
+    ]
+   },
+   {
+    "node": "p10",
+    "name": "Ακέφαλος M6",
+    "ex": [
+     0,
+     0,
+     40.0
+    ]
+   },
+   {
+    "node": "p11",
+    "name": "Πεταλούδα M6",
+    "ex": [
+     0,
+     0,
+     100.0
+    ]
+   },
+   {
+    "node": "p12",
+    "name": "Ακέφαλος M6",
+    "ex": [
+     0,
+     0,
+     40.0
+    ]
+   },
+   {
+    "node": "p13",
+    "name": "Πεταλούδα M6",
+    "ex": [
+     0,
+     0,
+     100.0
+    ]
+   }
+  ],
+  "explode": true
+ },
  "sigma4": {
   "title": "Μέγγενη πάγκου Σ-4",
-  "ref": "Συναρμολόγηση Σ-4",
   "parts": [
    {
     "node": "p00",
