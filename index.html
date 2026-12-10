@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D μοντέλα του βιβλίου</title>
+<meta name="claude:search" content="Προβολή 3D των εξαρτημάτων ενός βιβλίου μηχανολογικού σχεδίου. Ο αναγνώστης περιστρέφει το μοντέλο, αλλάζει όψη, κόβει με επίπεδο τομής με διαγράμμιση, αναπτύσσει τη συναρμολόγηση και το βλέπει σε επαυξημένη πραγματικότητα.">
+<style>
+ :root { --navy: #1f3a5f; --amber: #d98c1f; }
+ * { box-sizing: border-box; }
+ html, body { margin: 0; height: 100%; font-family: "Noto Sans", system-ui, sans-serif; color: #1b1e23; background: #f4f5f7; }
+ #index { max-width: 640px; margin: 0 auto; padding: 24px; }
+ #index h1 { color: var(--navy); font-size: 1.4rem; }
+ #index li { margin: .5rem 0; font-size: 1.1rem; }
+ #app { display: flex; flex-direction: column; height: 100%; }
+ header { background: var(--navy); color: #fff; padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+ header h1 { font-size: 1.05rem; margin: 0; flex: 1; }
+ header a { color: #cfe0f5; font-size: .85rem; }
+ #c { flex: 1; width: 100%; min-height: 0; display: block; touch-action: none; }
+ #pick { text-align: center; font-size: .9rem; padding: 4px; color: #444; min-height: 1.6em; }
+ .bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 10px; background: #fff; border-top: 1px solid #dde1e6; align-items: center; }
+ .bar b { font-size: .8rem; color: #555; margin-right: 2px; }
+ button, select { font: inherit; font-size: .9rem; padding: 6px 10px; border-radius: 6px; border: 1px solid #c5ccd5; background: #fff; }
+ button:active { background: #e8edf3; }
+ #ar { background: var(--amber); color: #fff; border-color: var(--amber); font-weight: 600; }
+ input[type=range] { width: 140px; }
+ label { font-size: .9rem; display: inline-flex; align-items: center; gap: 4px; }
+ #arnote { font-size: .85rem; color: #8a4b00; padding: 0 10px 8px; background: #fff; }
+ model-viewer { position: absolute; width: 1px; height: 1px; left: -10px; top: -10px; }
+</style>
+<script type="module" src="model-viewer.min.js"></script>
+</head>
+<body>
+<div id="index">
+ <h1>3D μοντέλα του βιβλίου</h1>
+ <p>Σαρώστε τον κωδικό QR δίπλα σε ένα σχήμα του βιβλίου ή διαλέξτε μοντέλο:</p>
+ <ul id="list"></ul>
+</div>
+<div id="app" hidden>
+ <header><h1 id="title"></h1><a href="./#" onclick="location.hash='';location.search='';return false">όλα τα μοντέλα</a></header>
+ <canvas id="c"></canvas>
+ <div id="pick">Πατήστε ένα εξάρτημα για το όνομά του</div>
+ <div class="bar">
+  <b>Όψη</b>
+  <button data-view="front">Πρόσοψη</button><button data-view="top">Κάτοψη</button>
+  <button data-view="left">Αριστερή</button><button data-view="iso">Ισομετρική</button>
+  <button id="ar">Δες το σε AR</button>
+ </div>
+ <div class="bar">
+  <label><input type="checkbox" id="sec"> Τομή</label>
+  <select id="secaxis"><option value="z">μετωπικό επίπεδο</option><option value="x">πλάγιο επίπεδο</option><option value="y">οριζόντιο επίπεδο</option></select>
+  <input type="range" id="secpos" min="0" max="1" step="0.005" value="0.5">
+  <button id="secflip">Αντιστροφή</button>
+  <span id="explodebox" hidden><label>Ανάπτυξη <input type="range" id="explode" min="0" max="1" step="0.01" value="0"></label></span>
+ </div>
+ <div id="arnote" hidden>Το AR ανοίγει από κινητό ή tablet (Android ή iPhone): σαρώστε τον κωδικό QR του βιβλίου με την κάμερα.</div>
+ <model-viewer id="mv" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" alt="3D μοντέλο"></model-viewer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
